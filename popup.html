@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meesho AI Optimizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            width: 320px;
+            min-height: 300px;
+            background: #1e293b;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .header {
+            background: #0f172a;
+            padding: 28px 24px;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #6366f1;
+        }
+        .header-icon {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+        .header h1 {
+            font-size: 20px;
+            font-weight: 900;
+            color: #6366f1;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .header p {
+            font-size: 13px;
+            color: #94a3b8;
+            font-weight: 500;
+        }
+        .content { padding: 24px; }
+
+        .glass-card {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 18px;
+            padding: 24px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-text {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .info-text p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-success {
+            background: #10b981;
+            color: white;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+        }
+        .btn-success:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        .feature-list li {
+            font-size: 13px;
+            color: #cbd5e1;
+            padding: 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .feature-list li::before {
+            content: '✅';
+            font-size: 14px;
+        }
+
+        .message {
+            position: fixed;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            z-index: 1000;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .message.success {
+            background: linear-gradient(135deg, #10b981, #14b8a6);
+            color: white;
+        }
+        .message.error {
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-icon">🚀</div>
+        <h1>AI Shipping Optimizer</h1>
+        <p>Reduce shipping costs by up to 40%</p>
+    </div>
+
+    <div class="content">
+        <div class="glass-card">
+            <div class="info-text">
+                <p>Open the Meesho supplier dashboard to start optimizing your product listings.</p>
+            </div>
+
+            <ul class="feature-list">
+                <li>Smart image variation generation</li>
+                <li>Automatic shipping cost detection</li>
+                <li>One-click apply to listing</li>
+                <li>Download optimized images</li>
+            </ul>
+
+            <button class="btn btn-success" id="open-meesho">🚀 Open Meesho Dashboard</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
